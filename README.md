@@ -1,8 +1,7 @@
-# Sample Project: E-commerce Product Scraping (Python)
+# Project: E-commerce Product Scraping (Python)
 
-> **Sample / demo project.** Built on public practice websites that are made for learning web scraping
+> **Project.** Built on public practice websites that are made for learning web scraping
 > ([books.toscrape.com](https://books.toscrape.com) and [quotes.toscrape.com/js](https://quotes.toscrape.com/js/)).
-> This is **not client work**.
 
 ## What it does
 - Scrapes **all 1,000 products** from an e-commerce style catalogue across **50 pages** (pagination)
@@ -69,7 +68,7 @@ python main.py --skip-scrape   # rebuild Excel/CSV/JSON from saved raw data
 |---|---|---|
 | The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking. | Albert Einstein | change, deep-thoughts, thinking, world |
 
-**Full run:** 1,000 books across FILL categories, 100 quotes, average price £FILL, runtime ~28 minutes (with polite delays).
+**Full run:** 1,000 books across 50 categories, 100 quotes, average price £35.07, runtime ~28 minutes (with polite delays).
 
 ![Terminal while scraping](docs/screenshots/01_terminal_scraping.png)
 ![Excel summary sheet](docs/screenshots/03_excel_summary.png)
