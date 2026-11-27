@@ -1,0 +1,6 @@
+requests>=2.31        # HTTP requests bhejne ke liye (static pages)
+beautifulsoup4>=4.12  # HTML parse karke data nikalne ke liye
+lxml>=5.0             # BeautifulSoup ke liye fast parser
+pandas>=2.0           # data cleaning + CSV/JSON/Excel export
+openpyxl>=3.1         # Excel formatting (bold header, widths, freeze, filters)
+playwright>=1.40      # real browser chalane ke liye (JS wali site)

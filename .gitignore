@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Learning scripts (portfolio ka hissa nahi)
+practice/
+
+# Output: sirf final files repo mein jayengi
+output/raw_*.json
+output/scraper.log
+
+# Excel/WPS ki temporary lock files
+~$*
+output/~$*
+
+# Videos (bari files)
+*.mp4
